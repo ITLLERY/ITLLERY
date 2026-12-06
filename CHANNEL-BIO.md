@@ -1,22 +1,20 @@
-Cybersecurity Student 🪖 I created this channel to improve my English, share what I learn at university, and document my cybersecurity projects.
+Cybersecurity student 🪖 I created this channel to improve my English, share what I learn at university, and document my cybersecurity projects.
 
 All security tests and experiments take place in my beloved 🤗❤️ isolated lab.
 
-Everyone is welcome, regardless of nationality, religion, or alignment with good, evil, or neutrality.
+Everyone is welcome, regardless of nationality, religion, or whether you stand for good or evil or remain neutral.
 
-One cannot exist without the other. Everything is interconnected.
+I believe good and evil cannot exist without each other; everything is interconnected.
 
-I've chosen the side of good, if such a side even exists.
-
-By using ITLLERY's content or even reading my bio, you automatically enter into an agreement with me on an energetic and planetary level.
+Whether you're using ITLLERY's content or simply reading my bio, consider this our ethical agreement:
 
 ⚠️ Never test systems or networks without explicit written permission from the owner.
 
-Unauthorized attacks and aggression have consequences under the Hermetic Principle of Cause and Effect.
+To me, unauthorized attacks and aggression are no exception to the universal law of cause and effect.
 
 Every action has consequences. Karma catches up with everyone, sooner or later. ⚔️
 
-I recommend reading The Kybalion - William Walker Atkinson before using my content!
+I highly recommend reading The Kybalion, attributed to William Walker Atkinson, before using my content!
 
 Let the real gameplay begin!
 
