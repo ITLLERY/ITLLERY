@@ -13,7 +13,6 @@ I also run local language models on my own GPUs and test how useful they are for
 ## Repositories
 
 - [Homelab](https://github.com/ITLLERY/itllery-homelab) — my machines, network design, configuration notes and test results.
-- [YouTube resources](https://github.com/ITLLERY/itllery-youtube) — commands and explanations that go with my videos.
 - **Offline AI** — a private work-in-progress where I prepare tests on a Windows laptop. I'll share the parts I finish and verify.
 
 ## About the documentation
